@@ -1,0 +1,22 @@
+# Python / Streamlit
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-wheel-metadata/
+.pytest_cache/
+.streamlit/
+
+# VSCode / settings
+.vscode/
+
+# Data files (keep the CSV locally)
+Top 100 most Streamed - Sheet1.csv
+
